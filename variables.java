@@ -1,4 +1,4 @@
-public class variables {
+public class java {
     public static void main(String[] args)
 
     {
